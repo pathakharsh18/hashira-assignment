@@ -1,0 +1,16 @@
+PS C:\Users\harsh\OneDrive\Desktop\Hashira_Test> node computeConstant.js input1.json
+>>
+Decoded roots (first k) as decimal BigInt:
+1: 4
+2: 7
+3: 12
+
+Computation summary:
+n (total provided in JSON) = 4
+k (roots used) = 3  -> actually used 3 roots
+Product of decoded roots = 336
+(-1)^{3} = -1
+Assuming a = 1 => constant term c = a * (-1)^3 * product
+
+Final constant term (c):
+-336
